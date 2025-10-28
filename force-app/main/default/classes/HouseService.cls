@@ -17,6 +17,7 @@ public with sharing class HouseService {
                    LIMIT 10
                 ];
 
+                System.debug('Ciao');
                   
                     for (integer i=0;i<lstHouses.size();i++) {
                         System.debug('Name: ' + lstHouses[i].Name + ', City: ' + lstHouses[i].City__c);
